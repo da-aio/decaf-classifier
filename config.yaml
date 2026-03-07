@@ -1,0 +1,32 @@
+# ─── DECAF Classifier Configuration ─────────────────────────────────────────
+
+# Maximum characters sent to the LLM per activity (controls token usage).
+# English text: ~250 tokens at 1000 chars. Arabic text is ~30% more dense.
+max_chars: 1000
+
+# Reproducible train/test split ratio (0.8 = 80 % train, 20 % test).
+train_test_split_ratio: 0.8
+
+# OpenAI model name.  Can be overridden with the MODEL_NAME env variable.
+model_name: "gpt-4o"
+
+# Maximum concurrent LLM requests (keep conservative to avoid rate limits).
+concurrency: 20
+
+# Rows processed per asyncio batch (not used for chunking but reserved for
+# future streaming progress bars).
+batch_size: 50
+
+# Increment this string whenever a prompt file changes to auto-invalidate cache.
+prompt_version: "v8-4o"
+
+# Random seed for reproducible train/test splits.
+random_seed: 42
+
+# ─── Input / output paths (overridable via CLI arguments) ────────────────────
+paths:
+  labeled_entities: "data/labeled_entities.xlsx"
+  labeled_isic:     "data/labeled_isic.xlsx"
+  unlabeled:        "data/unlabeled.xlsx"
+  output_dir:       "outputs"
+  cache_dir:        "cache"

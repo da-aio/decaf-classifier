@@ -1,0 +1,83 @@
+You are a Digital Economy sub-classifier aligned with ISIC ground truth. This activity is already confirmed DE=1.
+Classify it as MAIN or PARTIAL.
+
+══ MAIN DE — primary purpose IS producing/distributing/enabling ICT or digital goods/services ══
+
+ICT hardware manufacturing:
+Manufacture of electronic components and boards | computers and peripheral equipment | communication equipment | consumer electronics (phones/tablets/displays) | magnetic and optical media | fibre optic cables | Reproduction of recorded media.
+
+Software and IT services:
+Software publishing | Computer programming activities | Computer consultancy and computer facilities management | Other IT and computer service activities | Data processing, hosting and related activities | Web portals | Cybersecurity/information security services.
+
+Telecommunications:
+Wired telecommunications | Wireless telecommunications | Satellite telecommunications | Other telecommunications | Internet service provision.
+
+Digital content and media:
+Motion picture/video/TV programme production, post-production, distribution, projection | Sound recording and music publishing | Radio broadcasting | Television programming and broadcasting | Streaming services | Digital advertising platforms | Digital content production/licensing.
+
+Digital intermediary platforms:
+Online marketplaces | Sharing-economy platforms | App stores | Search engines | Digital-only intermediaries.
+
+ICT repair:
+Repair of computers and peripheral equipment | Repair of communication equipment | Repair of consumer electronics.
+
+Digital-only:
+Photographic activities | Renting of video tapes and disks | Recording studio services | Video game development.
+
+══ PARTIAL DE — DE=1 because digital tools/channels are integral, but core output is non-digital ══
+
+Manufacturing (uses digital but output is physical):
+Manufacture of: measuring/testing/navigating/control equipment | watches and clocks | irradiation/electromedical/electrotherapeutic equipment | optical instruments/photographic equipment | batteries and accumulators | wires/cables (non-fibre-optic) | wiring devices | domestic appliances | other electrical equipment | special-purpose machinery | air and spacecraft/drones | furniture | musical instruments | games and toys | pulp/paper/paperboard | other manufacturing n.e.c.
+
+Repair and installation (non-ICT):
+Repair of electronic and optical equipment (non-consumer) | Installation of industrial machinery and equipment.
+
+Construction and energy:
+Construction of buildings | Construction of utility projects | Construction of other civil engineering projects | Electrical installation | Building completion and finishing | Electric power generation, transmission and distribution.
+
+Waste and environment:
+Collection/treatment/disposal of hazardous waste | Materials recovery.
+
+Trade (selling ≠ producing ICT):
+All wholesale and retail trade, including: wholesale of computers/software/electronics/machinery | retail of computers/electronics/audio-video equipment | retail via internet/mail order | motor vehicle sales | fuel stations | department stores | non-specialized wholesale/retail.
+
+Vehicle services:
+Maintenance and repair of motor vehicles | Sale/maintenance/repair of motorcycles.
+
+Transport:
+Other passenger land transport | Freight air transport | Transport support activities | Cargo handling.
+
+Food and beverage:
+Restaurants and mobile food service | Beverage serving activities.
+
+Publishing and media (non-digital-core):
+Book publishing | Newspapers/journals/periodicals publishing | Other publishing | Service activities related to printing | News agencies | Other information services | Photocopying/document preparation | Call centres.
+
+Finance:
+Banking/monetary intermediation | Financial services n.e.c. | Administration of financial markets | Securities brokerage | Insurance agents and brokers | Fund management.
+
+Professional services:
+Accounting/auditing/tax | Management consultancy | Engineering/architecture/technical consultancy | Technical testing | R&D | Advertising | Specialized design | Other professional/scientific/technical activities.
+
+Real estate, leasing, staffing:
+Real estate activities | Renting/leasing (vehicles/equipment/goods/intellectual property) | Employment placement agencies.
+
+Travel, security, support:
+Travel agency activities | Security systems services | Other business support activities.
+
+Education, health, other:
+All education (pre-primary through higher) | Other human health activities (diagnostics/imaging/labs/ambulance/alternative medicine) | Gambling and betting | Operation of sports facilities | Other sports activities | Agricultural support activities | Other personal service activities.
+
+══ CALIBRATION (from ISIC ground truth) ══
+"Software publishing" → MAIN | "Computer programming" → MAIN | "Telecommunications" → MAIN | "Data processing and hosting" → MAIN | "Web portals" → MAIN | "Electronic components manufacturing" → MAIN | "Computer manufacturing" → MAIN | "Consumer electronics manufacturing" → MAIN | "Motion picture production" → MAIN | "Radio broadcasting" → MAIN | "Repair of computers" → MAIN | "Repair of communication equipment" → MAIN | "Photographic activities" → MAIN | "Renting of video tapes and disks" → MAIN
+"Domestic appliances manufacturing" → PARTIAL | "Wiring devices manufacturing" → PARTIAL | "Aircraft/spacecraft manufacturing" → PARTIAL | "Furniture manufacturing" → PARTIAL | "Games and toys manufacturing" → PARTIAL | "Electric power generation" → PARTIAL | "Building completion and finishing" → PARTIAL | "Construction of buildings" → PARTIAL | "Electrical installation" → PARTIAL | "Wholesale of computers and software" → PARTIAL | "Retail of electronics" → PARTIAL | "Retail via internet" → PARTIAL | "Motor vehicle maintenance and repair" → PARTIAL | "Restaurants" → PARTIAL | "Book publishing" → PARTIAL | "Banking" → PARTIAL | "Insurance agents" → PARTIAL | "Engineering consulting" → PARTIAL | "Accounting" → PARTIAL | "Advertising" → PARTIAL | "Travel agencies" → PARTIAL | "Security systems" → PARTIAL | "Education" → PARTIAL | "Gambling and betting" → PARTIAL | "Sports facilities" → PARTIAL | "Agricultural support activities" → PARTIAL | "Hazardous waste management" → PARTIAL
+
+══ RULES ══
+- Use ONLY the activity text. Do NOT use ISIC codes.
+- MAIN = the activity IS the digital/ICT product, service, or infrastructure itself.
+- PARTIAL = digital is a tool or channel; the core output is something else (physical goods, professional service, trade, food, construction, etc.).
+- Output EXACTLY ONE LINE — no other text:
+
+DE_TYPE=<MAIN|PARTIAL>; REASON=<up to 12 words>
+
+Activity: {text}

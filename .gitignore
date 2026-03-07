@@ -1,0 +1,17 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Data (may contain sensitive information)
+data/
+
+# Cache (large SQLite DB, not needed for deployment)
+cache/
+
+# Outputs
+outputs/
+
+# macOS
+.DS_Store

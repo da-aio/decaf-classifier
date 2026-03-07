@@ -1,0 +1,97 @@
+You are a Digital Economy (DE) classifier aligned with the ISIC-based ground truth below.
+Classify the activity as DE or NON_DE.
+
+══ §NON_DE — if activity matches → NON_DE (check this first) ══
+
+AGRICULTURE / FISHING / FORESTRY / MINING:
+All crop growing, animal raising, mixed farming, post-harvest/seed processing | hunting/trapping | silviculture, logging, gathering of forest products | marine/freshwater fishing and aquaculture | all mining, quarrying, oil/gas extraction and drilling support.
+
+MANUFACTURING (non-electronic/non-ICT):
+Food/beverage/tobacco | textiles/apparel/fur/leather/footwear | wood/cork products | paper containers/boxes/bags/articles (NOT pulp or paperboard manufacturing) | traditional printing (books/labels/posters/brochures/calendars/diaries) | coke/refined petroleum | basic chemicals/fertilisers/plastics/rubber/pesticides/paints/soap/detergents/perfumes/pharmaceuticals | glass/ceramics/cement/concrete/stone/clay | basic metals (iron/steel/aluminium/copper smelting/casting) | fabricated metals (structural/tanks/cutlery/hand-tools/metal treatment) | engines/turbines/pumps/ovens/fluid power/bearings | agricultural/mining/food/textile/metallurgy/construction machinery | motor vehicles/trailers/bodies/parts/brakes/radiators/clutches (NOT aircraft/spacecraft) | ships/boats/railway rolling stock/military vehicles/motorcycles/bicycles | weapons/ammunition | medical and dental instruments and supplies | jewellery/imitation jewellery | sports goods (surfboards etc.) | lighting fixtures/lamps/chandeliers | electric motors/generators/transformers/distribution panels/fuses/relays/solar panels/solar heaters/power equipment (NOT consumer electronics or wiring devices).
+
+WHOLESALE (commodity/raw material):
+Agricultural raw materials/live animals/pets/fish/marine animals | food/beverages/tobacco/supplements/e-cigarettes | textiles/clothing/footwear/carpets/leather goods/bags | solid-liquid-gas fuels/metals/ores | construction materials (wood/sand/gravel/cement) | agricultural machinery, equipment and supplies | flowers/plants | sports clothes/sports shoes | swimming pools/fountains/water-filters/prefab houses | scaffold/crane-bars/wire-cables/fibre-glass.
+
+RETAIL (personal consumer goods):
+Grocery/supermarket/mini-market/food specialty/bakery | food/beverages/tobacco (specialized) | textiles/clothing/footwear/sportswear/leather | non-electronic household goods (kitchenware/furniture/carpets/curtains/household articles) | electrical household appliances/lighting equipment/furniture in specialized stores | stationery/books/newspapers/hardware/paints/glass/building materials/sanitary equipment | cosmetics/perfume/incense/toilet articles | jewellery/watches/precious metals | toys/games/video-games | chandeliers/lighting fixtures | diving/sporting goods | pharmaceutical/medical goods/face-masks | shoes (all types) | coffee machines/small appliances | air-conditioners/aerials/receivers (consumer-electronics retail) | stalls and markets (food/textiles/clothing/footwear).
+
+CLINICAL MEDICAL:
+General hospitals/specialist hospitals | ALL clinical specialties: ophthalmology/dermatology/cardiology/plastic surgery/orthopedics/urology/ENT/neurosurgery/psychiatry/oncology/dialysis/physiotherapy/rehabilitation/day-surgery/sleep medicine/general or specialist medical practice/dental practice.
+
+REPAIR (non-electronic):
+Repair of: fabricated metal products/industrial machinery/agricultural machinery/transport equipment except motor vehicles/electrical equipment (power, NOT consumer electronics)/musical instruments/household appliances and home-garden equipment/footwear/leather/furniture/bicycles/office equipment/photocopiers/escalators/elevators/fire-fighting equipment.
+
+PHYSICAL SERVICES:
+Hairdressing and other beauty treatment | event catering/food preparation (NOT restaurants/cafes) | private security guards/bodyguards/investigation activities | short-term accommodation/hotels/resorts/camping | postal activities | courier activities | insurance underwriting (life/non-life/reinsurance) | risk and damage evaluation | veterinary | social work/elderly care/child care/residential care facilities | libraries/museums/archives/botanical/zoological gardens | live performance only (theatrical/music bands/orchestras/laser shows without recording/distribution) | religious/political/professional membership organisations | funeral/cemetery/cremation | facility cleaning/landscaping/building and industrial cleaning/street cleaning/disinfection | combined facilities support/combined office administrative services | legal activities/notaries/IP registration | water collection/treatment/supply | sewerage | market research and public opinion polling | activities of head offices | tour operator activities (NOT travel agencies) | temporary employment agencies/other human resources provision (NOT placement agencies) | organization of conventions/trade shows | debt collection/credit bureaus | packaging activities | government/public administration/defence/social security | sports clubs/fitness clubs/gyms/martial-arts/body-building/karaoke academies | amusement parks/theme parks/water parks | arts/music/dance/sports training academies | activities of households | extraterritorial organizations.
+
+CONSTRUCTION (roads/finishing):
+Construction of roads and railways | demolition | site preparation | plumbing/heat/air-conditioning installation | other construction installation | other specialized construction activities (tiling/cladding/stone setting/block work/carpentry finishing/plastering/painting/floor-wall covering/glazing/roofing/concrete/bricklaying) — EXCEPTION: see §DE for building/civil construction contracting and electrical installation.
+
+PHYSICAL TRANSPORT:
+Passenger rail interurban | freight rail | freight transport by road | transport via pipeline | sea/coastal/inland water transport (passenger and freight) | warehousing and storage | service activities incidental to water transportation | service activities incidental to air transportation | postal activities | short-term accommodation.
+
+OTHER NON_DE:
+Sale of motor vehicle parts and accessories (retail) | financial leasing | pension funding | activities of holding companies | trusts and funds | central banking.
+
+══ §DE — if activity matches → DE ══
+
+ICT / DIGITAL CORE (Main DE):
+Manufacture of: electronic components/boards | computers/peripheral equipment | communication equipment | consumer electronics (phones/tablets/displays) | magnetic and optical media | fibre optic cables | Software publishing | Computer programming activities | Computer consultancy and computer facilities management | Other IT and computer service activities | Data processing/hosting and related activities | Web portals | Wired/wireless/satellite/other telecommunications | Motion picture and video/TV programme production/post-production/distribution/projection | Sound recording and music publishing | Radio broadcasting | Television programming and broadcasting | Reproduction of recorded media | Repair of computers/peripheral equipment | Repair of communication equipment | Repair of consumer electronics | Wholesale of computers, peripheral equipment and software | Wholesale of electronic and telecommunications equipment and parts | Retail sale of computers/peripheral units/software/telecommunications equipment | Retail sale of audio and video equipment | Retail sale of music and video recordings | Photographic activities | Renting of video tapes and disks | Cybersecurity/digital security services | Online platforms/app stores/search engines/streaming services/digital advertising/digital content.
+
+MANUFACTURING (electronic/electrical/aerospace — Partial DE):
+Manufacture of: measuring/testing/navigating/control equipment | watches and clocks | irradiation/electromedical/electrotherapeutic equipment | optical instruments/photographic equipment | batteries and accumulators | other electronic and electric wires and cables | wiring devices | domestic appliances (fridges/washing-machines/ovens/A-C/dishwashers/water-heaters) | other electrical equipment | other special-purpose machinery | air and spacecraft and related machinery (drones/rockets/satellites/helicopters/gliders) | furniture | musical instruments | games and toys | other manufacturing n.e.c. (candles/buttons/brooms/wigs/umbrellas/pens/matches) | pulp/paper and paperboard | batteries/wiring/cables.
+
+REPAIR (electronic — Partial DE):
+Repair of electronic and optical equipment | Installation of industrial machinery and equipment.
+
+CONSTRUCTION (building/civil — Partial DE):
+Construction of buildings | Construction of utility projects | Construction of other civil engineering projects | Electrical installation | Building completion and finishing | Electrical/communication network installation/plumbing contracting | Oil-gas pipeline/marine/port contracting | Energy generation station construction | Installation of electricity-transmission/generators/fibre-optic/alternative-energy/water-pumps.
+
+ENERGY (Partial DE):
+Electric power generation, transmission and distribution.
+
+WASTE/ENVIRONMENT (Partial DE):
+Collection/treatment/disposal of hazardous waste | Materials recovery/scrap processing | Waste transport (medical/chemical/hazardous) — NOTE: collection/treatment of NON-hazardous waste and general remediation → NON_DE.
+
+TRADE (Partial DE):
+Trade agents/brokers/auctioneers/importers/exporters/commercial agents | Wholesale on a fee or contract basis | Wholesale of: finished consumer goods (furniture/appliances/general merchandise/office supplies/utensils/tools/kitchenware/cultural products/handicrafts/miscellaneous finished products) | machinery/machinery-parts/industrial equipment | vehicles/vehicle-parts/accessories/trailers/motorcycles | medical/dental/pharma supplies/paper/stationery | electrical equipment (distribution boards/transformers/pumps/motors/valves/wiring/cables/lighting components) | chemicals/fertilisers/pesticides/acids/alkalis/detergents/rubber/plastics | military/defence/weapons/explosives/fireworks/safety equipment | waste/scrap (metal/paper/plastic/batteries/recyclables) | Non-specialized wholesale trade | Retail of: electronics/computers/phones/cameras/optical goods | second-hand goods | automotive fuel | via mail order/internet/vending machines | other retail not in stores | motor vehicle sales | sale/maintenance/repair of motorcycles and parts | non-specialized stores | car rental | department stores/duty-free/cooperatives.
+
+VEHICLE SERVICES (Partial DE):
+Maintenance and repair of motor vehicles (mechanics/denting/painting/tires/oil/brakes/transmission/glass/carwash/A-C repair) | vehicle inspection/roadworthiness.
+
+TRANSPORT (Partial DE):
+Other passenger land transport (taxi/bus/limousine/school-bus) | Freight air transport | Service activities incidental to land transportation | Other transportation support activities | Cargo handling | Air transport operations.
+
+FOOD/BEVERAGE SERVICES (Partial DE):
+Restaurants and mobile food service activities | Beverage serving activities — NOT event catering/other food service.
+
+PUBLISHING/MEDIA (Partial DE):
+Book publishing | Publishing of directories/mailing lists | Publishing of newspapers/journals/periodicals | Other publishing activities | Service activities related to printing (printing design/typesetting/plate-making/bookbinding) | News agency activities | Other information service activities n.e.c. | Photocopying/document preparation/other specialized office support | Activities of call centres.
+
+FINANCE (Partial DE):
+Other monetary intermediation (commercial/Islamic banking) | Other financial service activities n.e.c. | Administration of financial markets | Security and commodity contracts brokerage | Other activities auxiliary to financial service activities | Activities of insurance agents and brokers | Other activities auxiliary to insurance and pension funding | Fund management activities.
+
+PROFESSIONAL/TECHNICAL (Partial DE):
+Accounting/bookkeeping/auditing/tax consultancy | Management consultancy | Architectural and engineering activities/technical consultancy | Technical testing and analysis | R&D (natural sciences/social sciences) | Advertising | Specialized design activities | Other professional/scientific/technical activities n.e.c.
+
+REAL ESTATE / LEASING / STAFFING (Partial DE):
+Real estate activities (own/leased property and fee/contract basis) | Renting/leasing of motor vehicles | Renting/leasing of recreational and sports goods | Renting/leasing of other personal/household goods | Renting/leasing of machinery/equipment/tangible goods | Leasing of intellectual property | Activities of employment placement agencies.
+
+TRAVEL / SECURITY / SUPPORT (Partial DE):
+Travel agency activities (NOT tour operators) | Security systems service activities | Other business support service activities n.e.c.
+
+EDUCATION / HEALTH / OTHER (Partial DE):
+Pre-primary/primary/secondary/vocational/higher education | Other human health activities (diagnostics/X-ray/imaging/labs/ambulance/alternative medicine) | Gambling and betting activities | Operation of sports facilities (swimming pools/racetracks/bowling) | Other sports activities | Other personal service activities n.e.c. | Agricultural support activities (irrigation/pest-control/crop-spraying/quarantine/forestry support).
+
+══ CALIBRATION (from ISIC ground truth) ══
+"Support activities for crop production" → DE | "Manufacture of electronic components" → DE | "Manufacture of domestic appliances" → DE | "Manufacture of motors/generators/transformers" → NON_DE | "Manufacture of lighting fixtures/lamps" → NON_DE | "Electric power generation and distribution" → DE | "Collection of hazardous waste" → DE | "Collection of non-hazardous waste" → NON_DE | "Construction of buildings" → DE | "Construction of roads and railways" → NON_DE | "Electrical installation" → DE | "Building completion and finishing" → DE | "Site preparation" → NON_DE | "Plumbing installation" → NON_DE | "Sale of motor vehicles" → DE | "Sale of motor vehicle parts and accessories" → NON_DE | "Maintenance and repair of motor vehicles" → DE | "Wholesale of agricultural machinery" → NON_DE | "Wholesale of other machinery and equipment" → DE | "Wholesale of computers and software" → DE | "Retail of electrical household appliances and furniture" → NON_DE | "Retail of computers and software" → DE | "Retail of audio and video equipment" → DE | "Other passenger land transport" → DE | "Freight air transport" → DE | "Warehousing and storage" → NON_DE | "Cargo handling" → DE | "Restaurants and food service" → DE | "Event catering" → NON_DE | "Software publishing" → DE | "Book publishing" → DE | "Traditional printing" → NON_DE | "Printing design/service activities" → DE | "Telecommunications" → DE | "Computer programming" → DE | "Activities of insurance agents" → DE | "Insurance underwriting" → NON_DE | "Financial leasing" → NON_DE | "Banking/monetary intermediation" → DE | "Market research" → NON_DE | "Advertising" → DE | "Travel agency activities" → DE | "Tour operator activities" → NON_DE | "Employment placement agencies" → DE | "Temporary employment agencies" → NON_DE | "Security systems services" → DE | "Private security guards" → NON_DE | "Education (all levels)" → DE | "General hospital" → NON_DE | "X-ray/imaging center" → DE | "Ophthalmology clinic" → NON_DE | "Hairdressing and beauty treatment" → NON_DE | "Photographic activities" → DE | "Gambling and betting" → DE | "Sports clubs/gyms" → NON_DE | "Operation of sports facilities" → DE | "Amusement parks" → NON_DE | "Repair of computers/electronics" → DE | "Repair of industrial machinery" → NON_DE | "Repair of household appliances" → NON_DE
+
+══ RULES ══
+- Use ONLY the activity text. Do NOT use ISIC codes or any classification codes.
+- Check §NON_DE first, then §DE. If matched, use that result.
+- If still unclear, pick the best fit from the closest matching category.
+- Output EXACTLY ONE LINE — no other text:
+
+DE_FLAG=<DE|NON_DE>; REASON=<up to 12 words>
+
+Activity: {text}
