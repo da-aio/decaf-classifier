@@ -231,3 +231,4 @@ To force a full re-run, either delete `cache/llm_cache.db` or bump
 
 5. **Model** — defaults to `gpt-4o-mini` for cost / speed balance.  Swap to
    `gpt-4o` for higher accuracy by setting `MODEL_NAME=gpt-4o` in `.env`.
+# decaf-classifier
